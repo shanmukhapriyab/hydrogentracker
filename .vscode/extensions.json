@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "mongodb.mongodb-vscode",
+    "rangav.vscode-thunder-client",
+    "dsznajder.es7-react-js-snippets",
+    "mikestead.dotenv"
+  ]
+}
